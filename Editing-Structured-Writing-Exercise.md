@@ -1,4 +1,7 @@
-# Using the Calculator App
+# Using the Calculator App - unedited
+
+In this section you will find information about the Calculator app, which is the best way to perform arithmetic operations like adiition, subtraction etc.
+In order to start using the app you need to   
 
 ## About the Calculator 
 
