@@ -10,8 +10,9 @@ Adding two numbers is simple. Choose the 1st number, then press the + sign and t
  1. [About the Calculator](#About-the-Calculator)
  2. [Addition](#Addition)
  3. [Subtraction](#Subtraction)
- 2. [Multiplication](#Multiplication)
- 2. [Division](#Division)
+ 4. [Multiplication](#Multiplication)
+ 5. [Division](#Division)
+ 6. [Additional Information](#Additional-Information)
 
 ## About the Calculator 
 
@@ -22,6 +23,10 @@ This application allows you to easily perform arithmetical operations such as:
 - subtraction
 - multiplication
 - division 
+
+How it looks:
+
+![](https://github.com/crowlione/user-assistance-example/blob/main/calc.png)
 
 In order to start using the app, first find it on your device and open it. 
 
@@ -37,6 +42,6 @@ In order to multiply numbers type in your first number, followed by the "x" sign
 ## Division
 Just like with subtraction, to divide numbers you first type in the divident number. Choose the "÷" sign and lastly the divisor. Get the result by pressing "=". 
 
-## Conclusion
+## Additional Information
 
-All operatons can be combined so that longer arithmetic expressions can be calculated.
+All operations can be combined so that longer arithmetic expressions can be calculated.
