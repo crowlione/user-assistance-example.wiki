@@ -6,6 +6,9 @@ Adding two numbers is simple. Choose the 1st number, then press the + sign and t
 
 # Using the Calculator App - edited  
 
+## Table of Contens:
+ 1. [About the Calculator]
+
 ## About the Calculator 
 
 Here you will find information about the calculator app. 
