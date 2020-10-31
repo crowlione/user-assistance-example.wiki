@@ -7,7 +7,11 @@ Adding two numbers is simple. Choose the 1st number, then press the + sign and t
 # Using the Calculator App - edited  
 
 ## Table of Contens:
- 1. [About the Calculator]
+ 1. [About the Calculator](#About-the-Calculator)
+ 2. [Addition](#Addition)
+ 3. [Subtraction](#Subtraction)
+ 2. [Multiplication](#Multiplication)
+ 2. [Division](#Division)
 
 ## About the Calculator 
 
@@ -32,3 +36,7 @@ In order to multiply numbers type in your first number, followed by the "x" sign
 
 ## Division
 Just like with subtraction, to divide numbers you first type in the divident number. Choose the "÷" sign and lastly the divisor. Get the result by pressing "=". 
+
+## Conclusion
+
+All operatons can be combined so that longer arithmetic expressions can be calculated.
