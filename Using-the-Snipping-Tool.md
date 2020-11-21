@@ -1,4 +1,4 @@
-## Using the Snipping Tool
+# Using the Snipping Tool
 
 ### Summary 
 Here you will learn how to use the Snipping Tool of your PC.
@@ -7,5 +7,13 @@ Here you will learn how to use the Snipping Tool of your PC.
 With the Snipping Tool you can take a screenshot of any part of your computer screen. You have a choice of different forms to "snip" from your screen, a delay option and can later edit the screenshot you took.
 
 ### Example 
-You can press the cirlce camera button at the middle of your screen in order to take a picture. 
 
+![](https://github.com/crowlione/user-assistance-example/blob/main/How-to-Use-Snipping-Tool-to-Take-a-Screenshot-on-windows.png)
+
+How to take a simple rectangular screenshot:
+
+* Find and open the Snipping Tool on your computer
+* Press the "New" button
+* Click the left button of your mouse and drag over the area you want to capture
+* Stop pressing the button and your screenshot will appear on the screen
+* Save the image with the "Save" button
