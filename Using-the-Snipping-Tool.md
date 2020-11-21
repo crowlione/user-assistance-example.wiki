@@ -17,3 +17,8 @@ How to take a simple rectangular screenshot:
 * Click the left button of your mouse and drag over the area you want to capture
 * Stop pressing the button and your screenshot will appear on the screen
 * Save the image with the "Save" button
+
+### Additional Information
+
+Need further assistance or have questions related to the topic? Send an email at:
+[katy99@mail.bg](mailto:katy99@mail.bg)
