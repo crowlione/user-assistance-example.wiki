@@ -12,11 +12,11 @@ With the Snipping Tool you can take a screenshot of any part of your computer sc
 
 How to take a simple rectangular screenshot:
 
-* Find and open the Snipping Tool on your computer
-* Press the "New" button
-* Click the left button of your mouse and drag over the area you want to capture
-* Stop pressing the button and your screenshot will appear on the screen
-* Save the image with the "Save" button
+1. Find and open the Snipping Tool on your computer
+1. Press the "New" button
+1. Click the left button of your mouse and drag over the area you want to capture
+1. Stop pressing the button and your screenshot will appear on the screen
+1. Save the image with the "Save" button
 
 ### Additional Information
 
